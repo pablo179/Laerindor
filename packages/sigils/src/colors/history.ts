@@ -1,3 +1,5 @@
+// Generated from src/colors/colors.json - do not edit by hand.
+
 export const history = {
   primary: '#0F6310',
   secondary: '#726F12',

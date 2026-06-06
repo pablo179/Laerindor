@@ -1,0 +1,37 @@
+{
+    "name": "@laerindor/treasury",
+    "version": "0.0.0",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "private": true,
+    "scripts": {
+        "build": "tsc",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "lint:check": "eslint . --max-warnings 0",
+        "dev": "tsc -w",
+        "check-types": "tsc --noEmit",
+        "clean": "rm -rf dist",
+        "format": "prettier --write",
+        "format:check": "prettier --check ."
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "dependencies": {
+        "@repo/typescript-config": ""
+    },
+    "devDependencies": {
+        "@repo/eslint-config": "",
+        "@types/react": "19.1.0",
+        "eslint": "^9.31.0",
+        "react": "^19.1.0",
+        "typescript": "5.8.3"
+    },
+    "peerDependencies": {
+        "react": "^19.1.0"
+    }
+}

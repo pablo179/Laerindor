@@ -1,8 +1,19 @@
-import tokens from './fonts.json';
+// Generated from src/fonts/fonts.json - do not edit by hand.
 
-export const fontFamilies = tokens.families.project;
-export const fontWeights = tokens.weights;
-export const fontStyles = tokens.styles;
+export const fontFamilies = {
+  titles: 'Quicksand',
+  content: 'Lato',
+} as const;
+
+export const fontWeights = {
+  regular: 400,
+  bold: 700,
+} as const;
+
+export const fontStyles = {
+  normal: 'normal',
+  italic: 'italic',
+} as const;
 
 export type FontFamily = keyof typeof fontFamilies;
 export type FontWeight = keyof typeof fontWeights;

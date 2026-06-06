@@ -1,9 +1,11 @@
 import js from "@eslint/js";
 import eslintConfigPrettier from "eslint-config-prettier";
-import tseslint from "typescript-eslint";
-import prettierPlugin from "eslint-plugin-prettier";
+import globals from "globals";
 import importPlugin from "eslint-plugin-import";
+import prettierPlugin from "eslint-plugin-prettier";
 import unicornPlugin from "eslint-plugin-unicorn";
+import tseslint from "typescript-eslint";
+
 import { config as baseConfig } from "./base.js";
 
 /**
