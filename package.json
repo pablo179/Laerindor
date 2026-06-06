@@ -9,7 +9,13 @@
     "lint": "turbo run lint",
     "check-types": "turbo run check-types",
     "clean": "turbo run clean && rm -rf node_modules",
-    "type-check": "turbo run check-types"
+    "type-check": "turbo run check-types",
+    "commit": "cz"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
   },
   "devDependencies": {
     "commitizen": "^4.3.1",
