@@ -1,4 +1,70 @@
 {
+    "weights": {
+        "regular": 400,
+        "bold": 700
+    },
+    "styles": {
+        "normal": "normal",
+        "italic": "italic"
+    },
+    "fontSources": {
+        "Bellefair": [
+            {
+                "path": "./Bellefair/Bellefair-Regular.ttf",
+                "weight": 400,
+                "style": "italic",
+                "format": "truetype"
+            }
+        ],
+        "CrimsonText": [
+            {
+                "path": "./Crimson_Text/CrimsonText-Regular.ttf",
+                "weight": 400,
+                "style": "normal",
+                "format": "truetype"
+            },
+            {
+                "path": "./Crimson_Text/CrimsonText-Bold.ttf",
+                "weight": 700,
+                "style": "normal",
+                "format": "truetype"
+            },
+            {
+                "path": "./Crimson_Text/CrimsonText-Italic.ttf",
+                "weight": 500,
+                "style": "italic",
+                "format": "truetype"
+            }
+        ],
+        "Quicksand": [
+            {
+                "path": "./Quicksand/Quicksand-VariableFont_wght.ttf",
+                "weight": 400,
+                "style": "normal",
+                "format": "truetype"
+            }
+        ],
+        "Lato": [
+            {
+                "path": "./Lato/Lato-Regular.ttf",
+                "weight": 400,
+                "style": "normal",
+                "format": "truetype"
+            },
+            {
+                "path": "./Lato/Lato-Bold.ttf",
+                "weight": 700,
+                "style": "normal",
+                "format": "truetype"
+            },
+            {
+                "path": "./Lato/Lato-Italic.ttf",
+                "weight": 400,
+                "style": "italic",
+                "format": "truetype"
+            }
+        ]
+    },
     "families": {
         "history": {
             "titles": "CrimsonText",
@@ -8,13 +74,5 @@
             "titles": "Quicksand",
             "content": "Lato"
         }
-    },
-    "weights": {
-        "regular": 400,
-        "bold": 700
-    },
-    "styles": {
-        "normal": "normal",
-        "italic": "italic"
     }
 }

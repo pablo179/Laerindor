@@ -1,13 +1,15 @@
+/* Generated from src/colors/colors.json - do not edit by hand. */
+
 :root {
-    --color-primary: #0F6310;
-    --color-secondary: #726F12;
-    --color-tertiary: #0F4663;
-    --color-positive: #25D02D;
-    --color-negative: #D02525;
-    --color-warning: #D0B425;
-    --color-info: #2594D0;
-    --color-black: #112612;
-    --color-white: #F2FFF3;
-    --color-gray: #7A817A;
-    --color-night: #354234;
+  --color-primary: #0f6310;
+  --color-secondary: #726f12;
+  --color-tertiary: #0f4663;
+  --color-positive: #25d02d;
+  --color-negative: #d02525;
+  --color-warning: #d0b425;
+  --color-info: #2594d0;
+  --color-black: #112612;
+  --color-white: #f2fff3;
+  --color-gray: #7a817a;
+  --color-night: #354234;
 }

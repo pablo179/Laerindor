@@ -1,28 +1,33 @@
+/* Generated from src/fonts/fonts.json - do not edit by hand. */
+
 @font-face {
-    font-family: 'Bellefair';
-    font-weight: 400;
-    font-display: swap;
-    src: url("./Bellefair/Bellefair-Regular.ttf") format("woff2");
+  font-family: 'Bellefair';
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url('./Bellefair/Bellefair-Regular.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: 'CrimsonText';
-    font-weight: 400;
-    font-display: swap;
-    src: url("./Crimson_Text/CrimsonText-Regular.ttf") format("woff2");
+  font-family: 'CrimsonText';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('./Crimson_Text/CrimsonText-Regular.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: 'CrimsonText';
-    font-weight: 700;
-    font-display: swap;
-    src: url("./Crimson_Text/CrimsonText-Bold.ttf") format("woff2");
+  font-family: 'CrimsonText';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('./Crimson_Text/CrimsonText-Bold.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: 'CrimsonText';
-    font-weight: 500;
-    font-style: italic;
-    font-display: swap;
-    src: url("./Crimson_Text/CrimsonText-Italic.ttf") format("wottf2");
+  font-family: 'CrimsonText';
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url('./Crimson_Text/CrimsonText-Italic.ttf') format('truetype');
 }

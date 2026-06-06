@@ -1,3 +1,5 @@
+// Generated from src/colors/colors.json - do not edit by hand.
+
 export const project = {
   primary: '#0F4763',
   secondary: '#12726A',
@@ -13,5 +15,3 @@ export const project = {
 };
 
 export default project;
-
-
