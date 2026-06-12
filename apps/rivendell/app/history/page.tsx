@@ -1,3 +1,4 @@
+// @ts-expect-error: Cannot find module './page.css'.
 import './page.css';
 
 export default function TestingFontPage() {

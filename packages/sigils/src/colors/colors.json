@@ -10,7 +10,8 @@
         "black": "#112612",
         "white": "#F2FFF3",
         "gray": "#7A817A",
-        "night": "#354234"
+        "night": "#354234",
+        "border": "#cb8202"
     },
     "project": {
         "primary": "#0F4763",

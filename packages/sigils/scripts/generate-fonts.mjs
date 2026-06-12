@@ -67,16 +67,20 @@ function emitFontCss(themeName, themeRoles, fontSources) {
       );
     }
     for (const face of faces) {
-      if (!face.path || typeof face.weight !== 'number') {
+      const weightIsNumber = typeof face.weight === 'number';
+      const weightIsRange = Array.isArray(face.weight) && face.weight.length === 2 &&
+        face.weight.every(w => typeof w === 'number');
+      if (!face.path || (!weightIsNumber && !weightIsRange)) {
         throw new Error(
-          `fonts.json: each face needs "path" and numeric "weight" (${fam} in theme "${themeName}")`
+          `fonts.json: each face needs "path" and a numeric weight or [min, max] range (${fam} in theme "${themeName}")`
         );
       }
+      const weightValue = weightIsRange ? face.weight.join(' ') : face.weight;
       const style = face.style ?? 'normal';
       const format = face.format ?? 'truetype';
       blocks.push(`@font-face {
   font-family: '${fam.replace(/'/g, "\\'")}';
-  font-weight: ${face.weight};
+  font-weight: ${weightValue};
   font-style: ${style};
   font-display: swap;
   src: url('${face.path}') format('${format}');

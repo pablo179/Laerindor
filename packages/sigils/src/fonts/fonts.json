@@ -12,7 +12,7 @@
             {
                 "path": "./Bellefair/Bellefair-Regular.ttf",
                 "weight": 400,
-                "style": "italic",
+                "style": "regular",
                 "format": "truetype"
             }
         ],
@@ -39,7 +39,7 @@
         "Quicksand": [
             {
                 "path": "./Quicksand/Quicksand-VariableFont_wght.ttf",
-                "weight": 400,
+                "weight": [300, 700],
                 "style": "normal",
                 "format": "truetype"
             }
