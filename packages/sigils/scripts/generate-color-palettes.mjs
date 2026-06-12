@@ -27,7 +27,7 @@ function normalizeHex(hex) {
 
 function emitTs(name, palette) {
   const lines = Object.entries(palette).map(
-    ([key, raw]) => `  ${key}: '${normalizeHex(raw)}',`
+    ([key, raw]) => `  ${key}${name.replace(/^./, name[0].toUpperCase())}: '${normalizeHex(raw)}',`
   );
   return `// Generated from src/colors/colors.json - do not edit by hand.
 
@@ -41,7 +41,7 @@ export default ${name};
 
 function emitCss(name, palette) {
   const lines = Object.entries(palette).map(
-    ([key, raw]) => `  --color-${key}: ${normalizeHex(raw).toLowerCase()};`
+    ([key, raw]) => `  --${name}-color-${key}: ${normalizeHex(raw).toLowerCase()};`
   );
   return `/* Generated from src/colors/colors.json - do not edit by hand. */
 

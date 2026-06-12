@@ -3,7 +3,7 @@
 @font-face {
   font-family: 'Bellefair';
   font-weight: 400;
-  font-style: italic;
+  font-style: regular;
   font-display: swap;
   src: url('./Bellefair/Bellefair-Regular.ttf') format('truetype');
 }

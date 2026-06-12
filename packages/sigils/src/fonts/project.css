@@ -26,7 +26,7 @@
 
 @font-face {
   font-family: 'Quicksand';
-  font-weight: 400;
+  font-weight: 300 700;
   font-style: normal;
   font-display: swap;
   src: url('./Quicksand/Quicksand-VariableFont_wght.ttf') format('truetype');

@@ -12,7 +12,7 @@
         "dev": "tsc -w",
         "check-types": "tsc --noEmit",
         "clean": "rm -rf dist",
-        "format": "prettier --write",
+        "format": "prettier --write .",
         "format:check": "prettier --check ."
     },
     "exports": {

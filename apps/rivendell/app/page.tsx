@@ -12,7 +12,6 @@ export default function Home() {
         {Object.entries(historyColors).map(([key, value]) => (
           <div key={key} className="color">
             <div
-              key={key}
               style={{
                 backgroundColor: value,
               }}
@@ -27,7 +26,6 @@ export default function Home() {
         {Object.entries(projectColors).map(([key, value]) => (
           <div key={key} className="color">
             <div
-              key={key}
               style={{
                 backgroundColor: value,
               }}
